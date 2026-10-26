@@ -39,6 +39,10 @@ Work through the files in order. Start with the assignment to understand the goa
 
 ## Setup
 
+Use [uv](https://docs.astral.sh/uv/getting-started/installation/) 0.13.5 or newer
+and Python 3.13.17 or a newer 3.13 patch release, as defined in
+[`.python-version`](.python-version).
+
 > [!NOTE]
 > Throughout these steps, text in angle brackets like `<repo-name>` is a **placeholder**. Replace it, including the `< >` brackets, with your own value. For example, `cd <repo-name>` becomes `cd ds-eda-project-template`.
 
