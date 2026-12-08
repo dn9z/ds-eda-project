@@ -234,7 +234,7 @@ wheels = [
 ]
 
 [[package]]
-name = "ds-eda-project-template"
+name = "ds-eda-project"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
