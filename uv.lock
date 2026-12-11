@@ -242,6 +242,7 @@ dependencies = [
     { name = "plotly" },
     { name = "psycopg2-binary" },
     { name = "python-dotenv" },
+    { name = "scipy" },
     { name = "seaborn" },
     { name = "sqlalchemy" },
 ]
@@ -258,6 +259,7 @@ requires-dist = [
     { name = "plotly", specifier = ">=6.8.0" },
     { name = "psycopg2-binary", specifier = ">=2.9.12" },
     { name = "python-dotenv", specifier = ">=1.2.2" },
+    { name = "scipy", specifier = ">=1.18.1" },
     { name = "seaborn", specifier = ">=0.13.2" },
     { name = "sqlalchemy", specifier = ">=2.0.50" },
 ]
